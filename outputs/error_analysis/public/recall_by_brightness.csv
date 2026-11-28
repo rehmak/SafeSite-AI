@@ -1,0 +1,4 @@
+group,n_objects,recall
+normal,1629,0.808
+bright,29,0.517
+dark,78,0.615

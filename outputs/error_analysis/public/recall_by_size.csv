@@ -1,0 +1,4 @@
+group,n_objects,recall
+large,1041,0.955
+medium,449,0.744
+small,246,0.207

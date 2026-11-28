@@ -1,0 +1,7 @@
+metric,pretrained_baseline,fine_tuned
+mAP@0.5 (all classes),0.0774,0.7939
+mAP@0.5:0.95 (all classes),0.0627,0.5874
+Precision (all),0.0817,0.8727
+Recall (all),0.0727,0.7434
+AP@0.5 Person only,0.9286,0.9613
+AP@0.5:0.95 Person only,0.7518,0.8204

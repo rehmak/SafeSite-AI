@@ -1,0 +1,10 @@
+true,predicted,count
+no_boots,boots,19
+no_helmet,helmet,8
+no_gloves,gloves,6
+no_vest,vest,6
+vest,no_vest,3
+boots,no_boots,3
+gloves,no_gloves,2
+no_goggle,goggles,1
+helmet,no_helmet,1
