@@ -21,9 +21,13 @@ a supervisor confirms every flag.
 | Precision / Recall | 0.082 / 0.073 | **0.873 / 0.743** |
 | AP@0.5, Person | 0.929 | **0.961** |
 
+![Training curves over 60 epochs: losses fall steadily while precision, recall and mAP rise](outputs/train/ppe_finetune/results.png)
+
 The pretrained COCO model detects people but has no PPE classes. Fine-tuning raises mAP@0.5 about 10×.
 The weakest classes are missing gear (no_goggle 0.41, no_helmet 0.62), and small objects (recall 0.21) are the main failure mode.
 Full details are in the [report](report/SafeSite_AI_Report.pdf).
+
+**Tech stack:** Python · Ultralytics YOLO11 · PyTorch · OpenCV · Pandas · Gradio · Google Colab (T4 GPU)
 
 ## Repository contents
 | Path | Contents |
